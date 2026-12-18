@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Exceeds GitHub's 100 MB per-file limit; regenerate from source data.
+processed_data.pkl
